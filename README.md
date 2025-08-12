@@ -24,13 +24,15 @@ A high-contrast style with a white background — ideal for forward-looking urba
 | Network  | Boundary   |               |       |
 | Network  | Centerline | ✔             | (1)   |
 | POI      | Location   |               |       |
+| Route    | Centerline |               | (2)   |
 | Terrain  | Elevation  |               |       |
 | Water    | Depth      |               |       |
-| Zoning   | Boundary   |               | (2)   |
+| Zoning   | Boundary   |               | (3)   |
 
 > **Notes:** \
 > (1) The script suffix determines label typeface: `(Chinese)` uses *Microsoft JhengHei UI*, while `(Latin)` uses *Segoe UI*. \
-> (2) Zoning styles are available by in-game color — `(By Color)` or zoning category — `(By Zoning)`.
+> (2) Route styles are available by in-game color — `(By Color)` or transport mode — `(By Transport)`. \
+> (3) Zoning styles are available by in-game color — `(By Color)` or zoning category — `(By Zoning)`.
 
 </details>
 
@@ -52,14 +54,16 @@ A colorful, detailed style suitable for everyday use and general-purpose mapping
 | Network  | Boundary   |               |        |
 | Network  | Centerline | ✔             | (1)(2) |
 | POI      | Location   | ✔             | (1)    |
+| Route    | Centerline |               | (3)    |
 | Terrain  | Elevation  |               |        |
 | Water    | Depth      |               |        |
-| Zoning   | Boundary   |               | (3)    |
+| Zoning   | Boundary   |               | (4)    |
 
 > **Notes:** \
 > (1) The script suffix determines label typeface: `(Chinese)` uses *Microsoft JhengHei UI*, while `(Latin)` uses *Segoe UI*. \
 > (2) The `-Arrows` suffix includes directional arrows along network lines. \
-> (3) Zoning styles are available by in-game color — `(By Color)` or zoning category — `(By Zoning)`.
+> (3) Route styles are available by in-game color — `(By Color)` or transport mode — `(By Transport)`. \
+> (4) Zoning styles are available by in-game color — `(By Color)` or zoning category — `(By Zoning)`.
 
 </details>
 
@@ -81,15 +85,17 @@ A low-saturation style with a beige background, perfect for use as a base map.
 | Network  | Boundary   |               |        |
 | Network  | Centerline | ✔             | (1)(2) |
 | POI      | Location   | ✔             | (1)    |
-| Terrain  | Elevation  |               | (3)    |
+| Route    | Centerline |               | (3)    |
+| Terrain  | Elevation  |               | (4)    |
 | Water    | Depth      |               |        |
-| Zoning   | Boundary   |               | (4)    |
+| Zoning   | Boundary   |               | (5)    |
 
 > **Notes:** \
 > (1) The script suffix determines label typeface: `(Chinese)` uses *Microsoft JhengHei UI*, while `(Latin)` uses *Segoe UI*. \
 > (2) The `-Arrows` suffix includes directional arrows along network lines. \
-> (3) Use `-Contours` for contour lines and `-Hillshade` for hillshade rendering. \
-> (4) Zoning styles are available by in-game color — `(By Color)` or zoning category — `(By Zoning)`.
+> (3) Route styles are available by in-game color — `(By Color)` or transport mode — `(By Transport)`. \
+> (4) Use `-Contours` for contour lines and `-Hillshade` for hillshade rendering. \
+> (5) Zoning styles are available by in-game color — `(By Color)` or zoning category — `(By Zoning)`.
 
 </details>
 

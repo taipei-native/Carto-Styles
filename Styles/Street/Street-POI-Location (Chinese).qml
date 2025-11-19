@@ -1,11 +1,5 @@
 <!DOCTYPE qgis PUBLIC 'http://mrcc.com/qgis.dtd' 'SYSTEM'>
-<qgis readOnly="0" styleCategories="LayerConfiguration|Symbology|Labeling" labelsEnabled="1" version="3.40.5-Bratislava">
-  <flags>
-    <Identifiable>1</Identifiable>
-    <Removable>1</Removable>
-    <Searchable>1</Searchable>
-    <Private>0</Private>
-  </flags>
+<qgis styleCategories="Symbology|Labeling" labelsEnabled="1" version="3.40.5-Bratislava">
   <renderer-v2 toleranceUnit="MM" toleranceUnitScale="3x:0,0,0,0,0,0" symbollevels="0" tolerance="3" forceraster="0" enableorderby="0" type="pointCluster" referencescale="-1">
     <renderer-v2 symbollevels="0" forceraster="0" enableorderby="0" type="RuleRenderer" referencescale="-1">
       <rules key="{95a11461-b853-4a26-9b8c-4e067a3ec7b5}">
@@ -5126,7 +5120,7 @@
           </callout>
         </settings>
       </rule>
-      <rule description="Bus / Tram Stops" scalemaxdenom="2500" filter="&quot;Category&quot; ~ 'Stop(?=Bus|Tram)'" key="{61eb8ed9-6ede-4edf-866b-36a23dea0540}" scalemindenom="1">
+      <rule description="Bus / Ferry / Tram Stops" scalemaxdenom="2500" filter="&quot;Category&quot; ~ 'Stop(?=Bus|Ferry|Tram)'" key="{61eb8ed9-6ede-4edf-866b-36a23dea0540}" scalemindenom="1">
         <settings calloutType="simple">
           <text-style fontSize="8" fontItalic="0" textColor="20,145,230,255,rgb:0.07843137254901961,0.56862745098039214,0.90196078431372551,1" multilineHeightUnit="Percentage" fontKerning="1" fontFamily="Microsoft JhengHei UI" blendMode="0" fontUnderline="0" forcedBold="0" fontSizeMapUnitScale="3x:0,0,0,0,0,0" multilineHeight="1" fieldName="if(regexp_match(&quot;Name&quot;, '^(?:\\p{Latin}|\\p{Z}|\\p{N}|\\p{P})+$'), &quot;Name&quot;, trim(regexp_replace(&quot;Name&quot;, concat('(.{1,', if(length(&quot;Name&quot;) > 6, to_int(length(&quot;Name&quot;) / 2), 6), '})'), '\\1\n')))" previewBkgrdColor="255,255,255,255,rgb:1,1,1,1" forcedItalic="0" fontSizeUnit="Point" capitalization="0" legendString="Tr" textOrientation="horizontal" isExpression="1" useSubstitutions="0" allowHtml="0" fontLetterSpacing="0" tabStopDistanceMapUnitScale="3x:0,0,0,0,0,0" fontWordSpacing="0" fontWeight="75" namedStyle="Bold" tabStopDistance="80" textOpacity="1" fontStrikeout="0" tabStopDistanceUnit="Point">
             <families/>
@@ -5814,6 +5808,5 @@
   </labeling>
   <blendMode>0</blendMode>
   <featureBlendMode>0</featureBlendMode>
-  <previewExpression>"Name"</previewExpression>
   <layerGeometryType>0</layerGeometryType>
 </qgis>
